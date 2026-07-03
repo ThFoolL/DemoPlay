@@ -7,6 +7,7 @@
 | 项目 | 类型 | 平台 | 说明 |
 |------|------|------|------|
 | [爆款制作人](baokuan-zhizuoren/) | 卡牌肉鸽 | Windows | 当一回游戏公司老板，招人出牌做爆款 |
+| [Ashgate Arena](ashgate-arena/) | 2D ACT 肉鸽 | Windows | 像素竞技场战斗 Demo，包含端侧模型运行包 |
 
 ---
 
